@@ -1,0 +1,63 @@
+{
+  "case_id": "CS-02",
+  "employee_alias": "Karyawan-B",
+  "job_title": "Officer Supply Chain Planning",
+  "evidence_mode": "assessment",
+  "competency_tier_note": "Data assessment tersedia (D9 MR/ND). Gap berbasis pengukuran formal.",
+  "gap_profile": [
+    {"competency_name": "Supply Chain Planning",      "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Risk Management",            "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Inventory Management",       "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Data Analytics",             "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Problem Analysis",           "gap_normalized": 1.0, "importance_weight": 0.8, "tier": "Primer"},
+    {"competency_name": "Continuous Improvement",     "gap_normalized": 1.0, "importance_weight": 0.8, "tier": "Primer"},
+    {"competency_name": "Collaborating",              "gap_normalized": 1.0, "importance_weight": 0.6, "tier": "Sekunder"}
+  ],
+  "top10_recommendations": [
+    {
+      "rank": 1,
+      "course_name": "Supply Chain Management: Perencanaan & Optimasi",
+      "final_score": 0.856,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Supply Chain Planning",
+      "explanation": "Karyawan tidak memenuhi standar (ND) pada kompetensi Supply Chain Planning dalam asesmen formal. Kursus ini secara langsung membahas demand forecasting, S&OP, dan optimasi distribusi — kompetensi inti yang dibutuhkan Officer Supply Chain Planning."
+    },
+    {
+      "rank": 2,
+      "course_name": "Manajemen Risiko Operasional untuk Supply Chain",
+      "final_score": 0.831,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Risk Management",
+      "explanation": "Hasil asesmen menunjukkan gap pada Risk Management (ND). Kursus fokus pada identifikasi dan mitigasi risiko rantai pasok — termasuk risiko supplier, logistik, dan gangguan produksi yang relevan dengan industri pupuk."
+    },
+    {
+      "rank": 3,
+      "course_name": "Analitik Data untuk Pengambilan Keputusan Operasional",
+      "final_score": 0.809,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Data Analytics",
+      "explanation": "Gap pada Data Analytics (ND dalam asesmen). Kursus mencakup penggunaan data untuk perencanaan produksi, analisis pola permintaan, dan pelaporan KPI supply chain menggunakan tools praktis."
+    },
+    {
+      "rank": 4,
+      "course_name": "Manajemen Inventori dan Pengendalian Stok",
+      "final_score": 0.787,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Inventory Management",
+      "explanation": "Gap pada Inventory Management teridentifikasi dari asesmen. Kursus membahas metode pengendalian stok (EOQ, safety stock), sistem gudang, dan optimasi biaya penyimpanan dalam konteks industri manufaktur."
+    },
+    {
+      "rank": 5,
+      "course_name": "Root Cause Analysis dan Problem Solving Operasional",
+      "final_score": 0.762,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Problem Analysis",
+      "explanation": "Gap pada Problem Analysis (Primer, bobot 0.8). Kursus mengajarkan metodologi RCA (5-Why, Fishbone, Fault Tree) yang langsung dapat diterapkan untuk analisis gangguan supply chain dan perbaikan proses."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "CS-04",
+  "employee_alias": "Karyawan-D",
+  "job_title": "Manager Keuangan & Akuntansi",
+  "evidence_mode": "fallback",
+  "competency_tier_note": "Data assessment tidak tersedia. Semua gap menggunakan nilai fallback (1.0).",
+  "gap_profile": [
+    {"competency_name": "Financial Accounting Management","gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Financial Analysis",          "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Tax Planning & Management",   "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Risk Management",             "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Decision Making",             "gap_normalized": 1.0, "importance_weight": 0.8, "tier": "Primer"},
+    {"competency_name": "Profitability Focus",         "gap_normalized": 1.0, "importance_weight": 0.8, "tier": "Primer"},
+    {"competency_name": "Business Acumen",             "gap_normalized": 1.0, "importance_weight": 0.6, "tier": "Sekunder"}
+  ],
+  "top10_recommendations": [
+    {
+      "rank": 1,
+      "course_name": "Financial Statement Analysis dan Pelaporan Keuangan",
+      "final_score": 0.862,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Financial Accounting Management",
+      "explanation": "Kursus ini merespons gap pada Financial Accounting Management (Teknis, bobot 1.0). Materi mencakup penyusunan laporan keuangan berstandar PSAK, konsolidasi, dan audit trail — fundamental untuk Manager Keuangan dalam memastikan akurasi pelaporan keuangan perusahaan."
+    },
+    {
+      "rank": 2,
+      "course_name": "Analisis Keuangan dan Financial Modeling",
+      "final_score": 0.841,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Financial Analysis",
+      "explanation": "Gap pada Financial Analysis (Teknis, bobot 1.0). Kursus membangun kemampuan analisis rasio keuangan, DCF valuation, dan financial modeling untuk mendukung pengambilan keputusan investasi dan operasional."
+    },
+    {
+      "rank": 3,
+      "course_name": "Perencanaan Pajak Korporat dan Kepatuhan Perpajakan",
+      "final_score": 0.818,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Tax Planning & Management",
+      "explanation": "Gap pada Tax Planning & Management (Teknis, bobot 1.0). Kursus membahas strategi perencanaan pajak korporat, rekonsiliasi fiskal, dan kepatuhan perpajakan — wajib bagi Manager Keuangan yang mengelola kewajiban perpajakan perusahaan."
+    },
+    {
+      "rank": 4,
+      "course_name": "Manajemen Risiko Keuangan dan Treasury",
+      "final_score": 0.794,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Risk Management",
+      "explanation": "Gap pada Risk Management dalam konteks keuangan (Teknis, bobot 1.0). Kursus fokus pada identifikasi risiko keuangan (likuiditas, kredit, pasar), hedging, dan manajemen treasury — penting untuk pengelolaan risiko keuangan perusahaan."
+    },
+    {
+      "rank": 5,
+      "course_name": "Business Decision Making Berbasis Data Keuangan",
+      "final_score": 0.766,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Decision Making",
+      "explanation": "Gap pada Decision Making (Primer, bobot 0.8) dan Business Acumen (Sekunder, bobot 0.6). Kursus membangun kemampuan menggunakan data keuangan untuk mendukung keputusan bisnis strategis dan operasional."
+    }
+  ]
+}

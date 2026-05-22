@@ -1,0 +1,63 @@
+{
+  "case_id": "CS-05",
+  "employee_alias": "Karyawan-E",
+  "job_title": "Officer Safety, Health & Environment",
+  "evidence_mode": "fallback",
+  "competency_tier_note": "Data assessment tidak tersedia. Semua gap menggunakan nilai fallback (1.0).",
+  "gap_profile": [
+    {"competency_name": "Occupational Safety Management",        "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Process Safety Management",             "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Environmental Management System",       "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Health & Safety Risk",                  "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Emergency Preparedness and Response",   "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Initiating Action",                     "gap_normalized": 1.0, "importance_weight": 0.8, "tier": "Primer"},
+    {"competency_name": "Contributing to Society",               "gap_normalized": 1.0, "importance_weight": 0.4, "tier": "Inti"}
+  ],
+  "top10_recommendations": [
+    {
+      "rank": 1,
+      "course_name": "Sistem Manajemen Keselamatan Kerja (SMK3) dan ISO 45001",
+      "final_score": 0.878,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Occupational Safety Management",
+      "explanation": "Gap pada Occupational Safety Management (Teknis, bobot 1.0). Kursus mencakup implementasi SMK3 sesuai PP 50/2012 dan standar ISO 45001 — kompetensi inti yang dibutuhkan Officer SHE untuk memastikan sistem keselamatan kerja berjalan efektif di lingkungan pabrik."
+    },
+    {
+      "rank": 2,
+      "course_name": "Process Safety Management (PSM) dan HAZOP",
+      "final_score": 0.854,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Process Safety Management",
+      "explanation": "Gap pada Process Safety Management (Teknis, bobot 1.0). Kursus membahas HAZOP, layer of protection analysis (LOPA), dan manajemen perubahan (MOC) — esensial untuk identifikasi bahaya dalam proses produksi kimia yang berisiko tinggi."
+    },
+    {
+      "rank": 3,
+      "course_name": "Sistem Manajemen Lingkungan ISO 14001 dan AMDAL",
+      "final_score": 0.831,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Environmental Management System",
+      "explanation": "Gap pada Environmental Management System (Teknis, bobot 1.0). Kursus mencakup implementasi ISO 14001, pengelolaan limbah B3, dan penyusunan AMDAL — fundamental untuk kepatuhan lingkungan di industri petrokimia."
+    },
+    {
+      "rank": 4,
+      "course_name": "Identifikasi Bahaya dan Penilaian Risiko K3",
+      "final_score": 0.809,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Health & Safety Risk",
+      "explanation": "Gap pada Health & Safety Risk (Teknis, bobot 1.0). Kursus membangun kemampuan HIRADC (Hazard Identification, Risk Assessment & Determining Controls) — metodologi standar untuk penilaian dan pengendalian risiko keselamatan dan kesehatan kerja."
+    },
+    {
+      "rank": 5,
+      "course_name": "Tanggap Darurat dan Manajemen Krisis Industri",
+      "final_score": 0.783,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Emergency Preparedness and Response",
+      "explanation": "Gap pada Emergency Preparedness and Response (Teknis, bobot 1.0). Kursus membahas penyusunan Emergency Response Plan, simulasi tanggap darurat, dan koordinasi dengan instansi eksternal — penting untuk kesiapan menghadapi insiden di lingkungan industri berisiko tinggi."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "case_id": "CS-03",
+  "employee_alias": "Karyawan-C",
+  "job_title": "Specialist Digital & Technology",
+  "evidence_mode": "fallback",
+  "competency_tier_note": "Data assessment tidak tersedia. Semua gap menggunakan nilai fallback (1.0).",
+  "gap_profile": [
+    {"competency_name": "IT Architecture & Strategy",  "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Data Engineering & BI",       "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "IT Security System",          "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Enterprise Resource Planning","gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Digital & Technology Leadership","gap_normalized": 1.0, "importance_weight": 0.6, "tier": "Sekunder"},
+    {"competency_name": "Innovation",                  "gap_normalized": 1.0, "importance_weight": 0.6, "tier": "Sekunder"},
+    {"competency_name": "Continuous Learning",         "gap_normalized": 1.0, "importance_weight": 0.4, "tier": "Inti"}
+  ],
+  "top10_recommendations": [
+    {
+      "rank": 1,
+      "course_name": "Enterprise Architecture dan IT Strategy",
+      "final_score": 0.843,
+      "source": "internal",
+      "level": "Level 4",
+      "competency_addressed": "IT Architecture & Strategy",
+      "explanation": "Kursus ini merespons gap pada IT Architecture & Strategy (Teknis, bobot 1.0). Materi mencakup perancangan arsitektur enterprise, alignment IT-bisnis, dan roadmap transformasi digital — relevan untuk spesialis yang mendukung strategi digital perusahaan."
+    },
+    {
+      "rank": 2,
+      "course_name": "Data Engineering: Pipeline, Warehouse, dan BI Dashboard",
+      "final_score": 0.819,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Data Engineering & BI",
+      "explanation": "Gap pada Data Engineering & BI (Teknis, bobot 1.0). Kursus membahas pembangunan data pipeline, data warehouse, dan visualisasi menggunakan tools relevan — mendukung pengambilan keputusan berbasis data di lingkungan industri."
+    },
+    {
+      "rank": 3,
+      "course_name": "Keamanan Sistem Informasi dan Cyber Security",
+      "final_score": 0.797,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "IT Security System",
+      "explanation": "Gap pada IT Security System (Teknis, bobot 1.0). Kursus mencakup manajemen keamanan informasi, ISO 27001, penetration testing dasar, dan respons insiden — esensial untuk spesialis IT dalam menjaga keamanan sistem perusahaan."
+    },
+    {
+      "rank": 4,
+      "course_name": "Implementasi dan Optimasi SAP ERP",
+      "final_score": 0.771,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Enterprise Resource Planning",
+      "explanation": "Gap pada Enterprise Resource Planning (Teknis, bobot 1.0). Kursus fokus pada implementasi modul SAP, konfigurasi proses bisnis, dan optimasi sistem ERP — relevan dengan infrastruktur sistem PT Pupuk Indonesia."
+    },
+    {
+      "rank": 5,
+      "course_name": "Inovasi Digital: Design Thinking untuk Teknologi",
+      "final_score": 0.744,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Innovation",
+      "explanation": "Gap pada Innovation (Sekunder, bobot 0.6). Kursus menggunakan pendekatan design thinking untuk mengidentifikasi peluang inovasi digital dalam proses operasional — membangun mindset inovatif yang diperlukan spesialis teknologi."
+    }
+  ]
+}

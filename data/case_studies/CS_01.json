@@ -1,0 +1,63 @@
+{
+  "case_id": "CS-01",
+  "employee_alias": "Karyawan-A",
+  "job_title": "Manager Human Capital Business Partner",
+  "evidence_mode": "fallback",
+  "competency_tier_note": "Kompetensi campuran: Inti (0.4), Sekunder (0.6), Primer (0.8), Teknis (1.0)",
+  "gap_profile": [
+    {"competency_name": "Career Management",          "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Performance Management",     "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Talent & Succession Management", "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Learning Management",        "gap_normalized": 1.0, "importance_weight": 1.0, "tier": "Teknis"},
+    {"competency_name": "Driving for Results",        "gap_normalized": 1.0, "importance_weight": 0.8, "tier": "Primer"},
+    {"competency_name": "Coaching & Developing Others","gap_normalized": 1.0, "importance_weight": 0.6, "tier": "Sekunder"},
+    {"competency_name": "Authenticity",               "gap_normalized": 1.0, "importance_weight": 0.4, "tier": "Inti"}
+  ],
+  "top10_recommendations": [
+    {
+      "rank": 1,
+      "course_name": "Manajemen Kinerja Berbasis Kompetensi",
+      "final_score": 0.821,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Performance Management",
+      "explanation": "Kursus ini direkomendasikan karena karyawan memiliki gap pada kompetensi Performance Management (Teknis, bobot 1.0). Kursus membahas perancangan KPI, siklus evaluasi kinerja, dan coaching berbasis data — langsung relevan dengan tanggung jawab HCBP dalam mengelola siklus kinerja karyawan."
+    },
+    {
+      "rank": 2,
+      "course_name": "Talent Management dan Suksesi",
+      "final_score": 0.798,
+      "source": "internal",
+      "level": "Level 3",
+      "competency_addressed": "Talent & Succession Management",
+      "explanation": "Gap pada Talent & Succession Management (Teknis, bobot 1.0) menjadi prioritas utama. Kursus mencakup identifikasi talent pool, peta suksesi, dan program kaderisasi — esensial untuk peran HCBP yang bertanggung jawab pada pipeline kepemimpinan."
+    },
+    {
+      "rank": 3,
+      "course_name": "Learning Needs Analysis dan Program Design",
+      "final_score": 0.774,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Learning Management",
+      "explanation": "Kursus ini relevan dengan gap Learning Management (Teknis, bobot 1.0). Materi mencakup analisis kebutuhan pelatihan, desain kurikulum, dan evaluasi efektivitas pembelajaran — mendukung peran HCBP sebagai mitra strategis pengembangan SDM."
+    },
+    {
+      "rank": 4,
+      "course_name": "Coaching Skills untuk Pemimpin HR",
+      "final_score": 0.751,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Coaching & Developing Others",
+      "explanation": "Gap pada Coaching & Developing Others (Sekunder, bobot 0.6) dan Driving for Results (Primer, bobot 0.8). Kursus membangun kemampuan memberikan umpan balik konstruktif dan mendampingi pengembangan karier karyawan secara efektif."
+    },
+    {
+      "rank": 5,
+      "course_name": "Career Pathing dan Individual Development Plan",
+      "final_score": 0.733,
+      "source": "internal",
+      "level": "Level 2",
+      "competency_addressed": "Career Management",
+      "explanation": "Relevan dengan gap Career Management (Teknis, bobot 1.0). Kursus membahas perancangan jalur karier, penyusunan IDP, dan fasilitasi diskusi pengembangan antara manajer dan karyawan."
+    }
+  ]
+}
